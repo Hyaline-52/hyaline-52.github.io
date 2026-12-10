@@ -857,3 +857,13 @@ body{font-family:Pretendard,'Malgun Gothic',sans-serif;line-height:1.75}
 .portfolio-home .timeline{padding-left:20px}
 }
 @media screen and (max-width:700px){.portfolio-home .site-header{row-gap:6px}}
+
+/* Profile alignment: share the portrait and caption left edge. */
+@media screen and (min-width:851px){
+ .portfolio-home .profile-card{width:240px;justify-self:center;align-self:start}
+ .portfolio-home .profile-card .portrait{height:320px}
+}
+@media screen and (min-width:621px) and (max-width:850px){
+ .portfolio-home .profile-card{width:195px;justify-self:center;align-self:start}
+ .portfolio-home .profile-card .portrait{height:260px}
+}
